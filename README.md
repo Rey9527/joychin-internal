@@ -9,6 +9,7 @@ Internal HTML app for JOY CHIN internal workflow management.
 ## 目前版本 / Current Version
 - `v0.19.1`
 - v0.19.1：更新 PWA 安裝、iOS 主畫面及瀏覽器分頁的久金圖示。
+- Sheets Phase 1 Preview：工作票與歷史報價唯讀，寫入限定獨立測試試算表。詳見 [預覽設定與驗收](operations/README.md)。
 
 ## 專案說明 / Project Overview
 這個專案目前是一個單檔 HTML 應用，主要用於管理詢價、報價、樣品、工作追蹤、訂單、採購、客戶、供應商、產品與文件。  
