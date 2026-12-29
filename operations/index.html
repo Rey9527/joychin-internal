@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="referrer" content="no-referrer">
+  <title>久金工作中心 · 預覽</title>
+  <link rel="icon" href="/assets/joychin-favicon.png">
+  <link rel="stylesheet" href="./operations.css">
+  <script src="./operations.js" defer></script>
+</head>
+<body>
+  <header>
+    <div class="brand"><img alt="" src="/assets/joychin-apple-touch.png" width="40" height="40"><div>JOY CHIN PSA <small>工作中心預覽</small></div></div>
+    <span id="account"></span>
+    <a id="login" href="/api/operations-auth?action=login" hidden>Google 登入</a>
+    <button id="logout" hidden>登出</button>
+  </header>
+  <main>
+    <nav aria-label="工作中心" hidden id="modules">
+      <button data-module="tickets" aria-pressed="true">工作票</button>
+      <button data-module="quotes" aria-pressed="false">歷史報價</button>
+      <button data-module="test" aria-pressed="false" hidden>測試工作票</button>
+    </nav>
+    <h1 id="title">工作票</h1>
+    <p id="notice" role="status" aria-live="polite"></p>
+    <label id="search-label" hidden>搜尋 <input id="search" type="search"></label>
+    <div id="results"></div>
+  </main>
+</body>
+</html>
